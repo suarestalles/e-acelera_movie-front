@@ -1,3 +1,3 @@
 export const envs = {
-    apiUrl: process.env.BASE_URL
+    apiUrl: process.env.NEXT_PUBLIC_API_URL
 }
