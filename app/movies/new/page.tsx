@@ -12,7 +12,6 @@ export default function NewMoviePage() {
     const router = useRouter()
 
     async function handleCreateMovie(data: MovieFormData) {
-        console.log('TESTING')
         await toast.promise(
             movieService.create(data),
             {

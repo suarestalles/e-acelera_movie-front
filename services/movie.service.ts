@@ -1,4 +1,3 @@
-import { envs } from "@/config/env";
 import { CreateMovieDTO } from "@/dtos/movie/CreateMovieDTO";
 import { UpdateMovieDTO } from "@/dtos/movie/UpdateMovieDTO";
 import { api } from "@/lib/api";
@@ -8,7 +7,6 @@ const movieUrl = "/movies"
 
 export const movieService = {
     async findAll(): Promise<Movie[]> {
-        console.log(`ENVS>>>>>>_${envs.apiUrl}`)
         const { data } = await api.get(movieUrl)
         return data
     },
