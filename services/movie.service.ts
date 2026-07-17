@@ -8,7 +8,7 @@ const movieUrl = "/movies"
 
 export const movieService = {
     async findAll(): Promise<Movie[]> {
-        console.log(process.env.BASE_URL)
+        console.log(`ENVS>>>>>>_${envs.apiUrl}`)
         const { data } = await api.get(movieUrl)
         return data
     },
