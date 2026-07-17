@@ -3,10 +3,13 @@
 import { NavBar } from "@/components/layout/Navbar";
 import { MovieGrid } from "@/components/movie/MovieGrid";
 import { Input } from "@/components/ui/Input";
+import { envs } from "@/config/env";
 import { useMovies } from "@/hooks/useMovies";
 
 export default function Home() {
   const {movies, search, setSearch, loading, error} = useMovies()
+
+  console.log(`ENVS>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ${envs.apiUrl}`)
 
   if(loading) {
     return <h1>Loading...</h1>
