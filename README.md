@@ -1,36 +1,177 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎬 Acelera Movies - Frontend
 
-## Getting Started
+Frontend de um catálogo de filmes desenvolvido com **Next.js** e **TypeScript**, onde usuários podem visualizar filmes cadastrados, acessar detalhes e realizar novos cadastros através de uma interface moderna e responsiva.
 
-First, run the development server:
+O projeto foi desenvolvido com foco em boas práticas de desenvolvimento frontend, utilizando componentes reutilizáveis, validação de formulários e integração com uma API backend.
+
+---
+
+## 🚀 Funcionalidades
+
+* ✅ Listagem de filmes cadastrados
+* ✅ Visualização dos detalhes de um filme
+* ✅ Cadastro de novos filmes
+* ✅ Edição de filmes existentes
+* ✅ Pesquisa de filmes pelo título
+* ✅ Validação de formulários
+* ✅ Interface responsiva
+* ✅ Feedback visual de ações do usuário
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+### Frontend
+
+* [Next.js](https://nextjs.org/) - Framework React para aplicações web
+* [React](https://react.dev/) - Biblioteca para construção da interface
+* [TypeScript](https://www.typescriptlang.org/) - Tipagem estática
+* [Tailwind CSS](https://tailwindcss.com/) - Estilização da aplicação
+* [React Hook Form](https://react-hook-form.com/) - Gerenciamento de formulários
+* [Zod](https://zod.dev/) - Validação e definição de schemas
+* [Sonner](https://sonner.emilkowal.ski/) - Notificações e feedbacks
+
+---
+
+## 📂 Estrutura do projeto
+
+```
+src/
+├── app/
+│   ├── movies/
+│   │   ├── [id]/
+│   │   └── new/
+│   └── page.tsx
+│
+├── components/
+│   ├── layout/
+│   ├── movie/
+│   └── ui/
+│
+├── hooks/
+│   └── useMovies.ts
+│
+├── services/
+│   └── movie.service.ts
+│
+├── schemas/
+│   └── movie.schema.ts
+│
+└── types/
+    └── movie/
+```
+
+---
+
+## ⚙️ Como executar o projeto
+
+### Pré-requisitos
+
+Antes de começar, você precisa ter instalado:
+
+* Node.js
+* npm ou yarn
+
+---
+
+### Instalação
+
+Clone o repositório:
+
+```bash
+git clone <repository-url>
+```
+
+Entre na pasta do projeto:
+
+```bash
+cd frontend
+```
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+---
+
+### Configuração das variáveis de ambiente
+
+Crie um arquivo `.env.local` na raiz do projeto:
+
+```env
+NEXT_PUBLIC_API_URL=http://localhost:3001
+```
+
+Altere a URL caso sua API esteja rodando em outro endereço.
+
+---
+
+### Executando o projeto
+
+Modo desenvolvimento:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+A aplicação estará disponível em:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🖼️ Interface
 
-To learn more about Next.js, take a look at the following resources:
+A aplicação possui:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* Página inicial com catálogo de filmes;
+* Busca por título;
+* Cards com informações principais;
+* Página de detalhes;
+* Formulário reutilizável para criação e edição;
+* Componentes UI compartilhados.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🔗 Integração com Backend
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+O frontend consome uma API REST responsável pelo gerenciamento dos filmes.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Operações disponíveis:
+
+* Buscar todos os filmes;
+* Buscar filme por ID;
+* Criar filme;
+* Atualizar filme;
+* Remover filme.
+
+O backend será documentado separadamente.
+
+---
+
+## 📌 Próximos passos
+
+Possíveis melhorias futuras:
+
+* [ ] Autenticação de usuários
+* [ ] Upload de imagens
+* [ ] Paginação do catálogo
+* [ ] Ordenação e filtros avançados
+* [ ] Testes automatizados
+* [ ] Deploy da aplicação
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido por **Talles Suares**.
+
+---
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT.
